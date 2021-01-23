@@ -37,4 +37,4 @@ Step 3:
 Upon creating the linear you can customize the linear settings by clicking the "customize" button. You can choose various options like arrow size, number size and others.
 
 **Result**
-Linear dimensions of a rectangle-sized room, consisting of four walls.
+![](https://github.com/underfree222/user-assistance-radoslav/blob/main/Screenshot2.png)
