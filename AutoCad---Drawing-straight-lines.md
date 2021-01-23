@@ -37,4 +37,4 @@ Step 3:
 Make sure you are correctly pointing to the end of your lines when connecting them to ensure you are creating a proper triangle.
 
 **Result**
-Drawing of a rectangle-sized room, consisting of four walls.
+![](https://github.com/underfree222/user-assistance-radoslav/blob/main/Screenshot_2.png)
