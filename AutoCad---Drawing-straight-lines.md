@@ -17,7 +17,7 @@ Installed and activated version of Adobe Autocad - version 2010 or newer.
 No prior knowledge is needed.
 
 **Steps**
-Тука правим стъпките и инфографика?
+![](https://github.com/underfree222/user-assistance-radoslav/blob/main/Picture1.png)
 
 **Result**
 Drawing of a rectangle-sized room, consisting of four walls and a door.
