@@ -37,4 +37,5 @@ Step 3:
 Make sure you are only selecting the object you'd like to make an array of.
 
 **Result**
+
 ![](https://github.com/underfree222/user-assistance-radoslav/blob/main/Screenshot_5.png)
