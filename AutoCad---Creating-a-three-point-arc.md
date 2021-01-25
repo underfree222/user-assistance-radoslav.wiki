@@ -23,7 +23,7 @@ Drawing, consiting of two parallel that need to be connected.
 
 **Steps:**
 
-![](https://github.com/underfree222/user-assistance-radoslav/blob/main/Picture_4.png)
+![](https://github.com/underfree222/user-assistance-radoslav/blob/main/Picture4.png)
 
 In the infographic above you can find the nessecary steps, needed to perform this task.
 
