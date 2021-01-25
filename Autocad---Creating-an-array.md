@@ -39,3 +39,7 @@ Make sure you are only selecting the object you'd like to make an array of.
 **Result**
 
 ![](https://github.com/underfree222/user-assistance-radoslav/blob/main/Screenshot_5.png)
+
+**Reference:** 
+
+AutoCAD For Dummies 17e 17th Edition - https://www.amazon.com/AutoCAD-Dummies-17th-Bill-Fane/dp/1119255791
