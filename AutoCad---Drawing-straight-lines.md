@@ -38,3 +38,7 @@ Make sure you are correctly pointing to the end of your lines when connecting th
 
 **Result**
 ![](https://github.com/underfree222/user-assistance-radoslav/blob/main/Screenshot_2.png)
+
+**Reference:** 
+
+AutoCAD For Dummies 17e 17th Edition - https://www.amazon.com/AutoCAD-Dummies-17th-Bill-Fane/dp/1119255791
