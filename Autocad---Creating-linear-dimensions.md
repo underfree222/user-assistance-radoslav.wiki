@@ -38,3 +38,7 @@ Upon creating the linear you can customize the linear settings by clicking the "
 
 **Result**
 ![](https://github.com/underfree222/user-assistance-radoslav/blob/main/Screenshot_3.png)
+
+**Reference:** 
+
+AutoCAD For Dummies 17e 17th Edition - https://www.amazon.com/AutoCAD-Dummies-17th-Bill-Fane/dp/1119255791
