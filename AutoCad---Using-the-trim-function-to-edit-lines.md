@@ -40,3 +40,7 @@ Delete the obsolete lines by left clicking. After you are done press Enter to ex
 
 **Result**
 ![](https://github.com/underfree222/user-assistance-radoslav/blob/main/Screenshot_1.png)
+
+**Reference:** 
+
+AutoCAD For Dummies 17e 17th Edition - https://www.amazon.com/AutoCAD-Dummies-17th-Bill-Fane/dp/1119255791
